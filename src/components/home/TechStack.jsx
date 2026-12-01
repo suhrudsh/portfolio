@@ -2,7 +2,7 @@ import { TechIcon, techLabel } from "@/components/home/techIcons";
 
 const groups = [
   { label: "Design", items: ["figma", "blender"] },
-  { label: "Motion & 3D", items: ["gsap", "three", "glsl"] },
+  { label: "Motion & 3D", items: ["gsap", "motion", "three", "glsl"] },
   {
     label: "Build",
     items: ["react", "nextjs", "astro", "tailwind", "framer", "sanity"],
