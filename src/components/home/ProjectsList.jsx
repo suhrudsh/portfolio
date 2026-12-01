@@ -6,6 +6,7 @@ import {
 } from "@fortawesome/free-solid-svg-icons";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { useRef, useState } from "react";
+import { TechIcon, hasTech, techLabel } from "@/components/home/techIcons";
 
 export default function ProjectsList({ filteredRepos }) {
   const [currentPage, setCurrentPage] = useState(0);
@@ -103,6 +104,16 @@ export default function ProjectsList({ filteredRepos }) {
                     <span className="group-hover:text-accent text-lg font-medium tracking-tight text-balance transition-colors">
                       {formatRepoName(repo.name)}
                     </span>
+                    {repo.topics?.some(hasTech) && (
+                      <span className="text-text-500 relative mt-3 flex flex-wrap gap-x-3 gap-y-2">
+                        {repo.topics.filter(hasTech).map((t) => (
+                          <span key={t} title={techLabel(t)}>
+                            <TechIcon name={t} className="size-5" />
+                            <span className="sr-only">{techLabel(t)}</span>
+                          </span>
+                        ))}
+                      </span>
+                    )}
                     <span className="text-text-400 group-hover:text-text mt-4 inline-flex items-center gap-2 text-[0.58rem] font-medium tracking-[0.16em] uppercase transition-colors sm:text-[0.62rem] sm:tracking-[0.18em] lg:text-[0.7rem] lg:tracking-[0.2em]">
                       <span>Click to visit</span>
                       <span className="text-accent" aria-hidden="true">

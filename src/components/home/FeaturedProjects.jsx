@@ -49,6 +49,7 @@ export function FeaturedProjects() {
           imgSrc={"/images/miragefx-thumbnail.webp"}
           imgAlt={"MirageFX Thumbnail"}
           title={"MirageFX"}
+          tech={["figma", "blender", "nextjs", "gsap", "tailwind", "sanity"]}
         >
           MirageFX is a VFX and CGI studio focused on high-impact digital
           visuals. Together, we designed a mobile-first, single-page site that
@@ -61,6 +62,7 @@ export function FeaturedProjects() {
           imgSrc={"/images/pdf-thumbnail.webp"}
           imgAlt={"Pune Design Festival Thumbnail"}
           title={"Pune Design Festival 2026"}
+          tech={["framer"]}
         >
           Pune Design Festival is an annual event celebrating design organised
           by the Association of Designers of India (ADI). For the 2026 edition,
@@ -77,6 +79,15 @@ export function FeaturedProjects() {
           imgSrc={"/images/auralis-cymbals-thumbnail.webp"}
           imgAlt={"Auralis Cymbals Thumbnail"}
           title={"Auralis Cymbals"}
+          tech={[
+            "figma",
+            "blender",
+            "react",
+            "three",
+            "gsap",
+            "glsl",
+            "tailwind",
+          ]}
         >
           Auralis Cymbals is a fictional brand of high-end, handcrafted cymbals.
           This landing page concept showcases a sleek, modern design with
@@ -89,6 +100,7 @@ export function FeaturedProjects() {
           imgSrc={"/images/streamsync-thumbnail.webp"}
           imgAlt={"StreamSync Thumbnail"}
           title={"StreamSync"}
+          tech={["figma", "blender", "react", "three", "gsap", "tailwind"]}
         >
           A concept landing page for a fictional streaming service, StreamSync.
           I got to explore how to integrate 3D animations and interactive UI
@@ -102,6 +114,7 @@ export function FeaturedProjects() {
           imgSrc={"/images/metronome-thumbnail.webp"}
           imgAlt={"3D Marble Metronome Thumbnail"}
           title={"3D Marble Metronome"}
+          tech={["figma", "blender", "react", "three", "tailwind"]}
         >
           A fun personal project where I created a 3D metronome using Three.js
           and React. The metronome features a realistic marble texture, smooth
@@ -115,6 +128,7 @@ export function FeaturedProjects() {
           imgSrc={"/images/lemons-404-thumbnail.webp"}
           imgAlt={"Lemons 404 Thumbnail"}
           title={"Lemons 404 Page"}
+          tech={["figma", "blender", "react", "three", "tailwind"]}
         >
           A whimsical 404 error page concept featuring animated lemons and a
           lighthearted message. This project highlights creative error handling
