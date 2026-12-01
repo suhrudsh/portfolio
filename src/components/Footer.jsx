@@ -9,7 +9,7 @@ export function Footer() {
         <div className="border-text-700/70 flex flex-col gap-12 border-t pt-6 sm:pt-8">
           <div className="flex flex-col gap-12 lg:flex-row lg:items-end lg:justify-between">
             <div className="max-w-3xl">
-              <p className="text-3xl leading-none font-black tracking-tight text-balance sm:text-5xl lg:text-6xl xl:text-7xl">
+              <p className="block text-4xl font-black tracking-tight text-balance md:text-6xl lg:text-6xl lg:leading-16 xl:text-7xl xl:leading-20 2xl:text-8xl 2xl:leading-24">
                 Got a design you think can&apos;t be built
                 <span className="text-accent">?</span>
               </p>
