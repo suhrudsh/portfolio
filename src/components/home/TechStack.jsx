@@ -22,7 +22,7 @@ export function TechStack() {
             <h3 className="text-text-400 text-[0.62rem] font-medium tracking-[0.18em] uppercase lg:text-[0.7rem] lg:tracking-[0.2em]">
               {label}
             </h3>
-            <ul className="mt-4 grid grid-flow-col grid-rows-3 gap-2">
+            <ul className="mt-4 grid grid-flow-col grid-cols-2 grid-rows-3 gap-2">
               {items.map((item) => (
                 <li
                   key={item}
