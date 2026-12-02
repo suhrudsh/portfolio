@@ -13,6 +13,8 @@ const satoshi = localFont({
 });
 
 export const metadata = {
+  metadataBase: new URL("https://suhrud.dev"),
+  alternates: { canonical: "/" },
   title: "Suhrud Shringarputale | Creative Developer for Design Teams",
   description:
     "Suhrud is a creative developer who started out in design. He turns ambitious designs into working websites, with motion, interactive 3D and brand detail intact.",
@@ -31,7 +33,7 @@ export const metadata = {
     title: "Suhrud Shringarputale | Creative Developer for Design Teams",
     description:
       "Suhrud is a creative developer who started out in design. He turns ambitious designs into working websites, with motion, interactive 3D and brand detail intact.",
-    url: "https://suhrud.vercel.app", // Replace with your live domain
+    url: "https://suhrud.dev",
     siteName: "Suhrud Portfolio",
     images: [
       {
