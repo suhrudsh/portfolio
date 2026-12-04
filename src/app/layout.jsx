@@ -64,7 +64,11 @@ export const metadata = {
     },
   },
   icons: {
-    icon: "/favicon.ico",
+    icon: [
+      { url: "/favicon.ico", sizes: "48x48" },
+      { url: "/icon.svg", type: "image/svg+xml", sizes: "any" },
+    ],
+    apple: "/apple-icon.png",
   },
   other: {
     "google-site-verification": "u304_7CdBdOcMSuCcrJ-0yOPWhVNgOu3_X6atMLMf8Y", // Replace after adding site to Search Console
